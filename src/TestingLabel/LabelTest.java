@@ -1,0 +1,12 @@
+package TestingLabel;
+
+import javax.swing.*;
+
+public class LabelTest {
+    public static void main(String[] args) {
+        LabelFrame labelframe = new LabelFrame();
+        labelframe.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        labelframe.setSize(250,160);
+        labelframe.setVisible(true);
+    }
+}
