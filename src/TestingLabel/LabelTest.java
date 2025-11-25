@@ -1,6 +1,6 @@
 package TestingLabel;
 
-import javax.swing.*;
+import javax.swing.JFrame;
 
 public class LabelTest {
     public static void main(String[] args) {
